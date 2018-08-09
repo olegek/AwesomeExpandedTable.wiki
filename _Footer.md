@@ -1,2 +1,1 @@
-### Created by Olegek ### 
-### 2018### 
+### Created by Olegek | 2018 ### 
