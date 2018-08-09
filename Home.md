@@ -24,6 +24,8 @@ You can customize "ExpandTableCell" - as you like and every as you need.
 
 **Example for use: **
 
+You can just download it or follow this step's
+
 1) Firs of all you need to generate tableValue like this:
 
 >     func generateTestValue() -> [String:Any] {
