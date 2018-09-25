@@ -64,14 +64,8 @@ You can just download it or follow this step's
 
 2) Next just init ExpandTableView
  
->    let table = ExpandTableView(generateTestValue())
->    self.view.addSubview(table)
->    table.translatesAutoresizingMaskIntoConstraints = false
->    table.topAnchor.constraint(equalTo: self.view.topAnchor, constant: 0).isActive = true
->    table.leftAnchor.constraint(equalTo: self.view.leftAnchor, constant: 0).isActive = true
->    table.rightAnchor.constraint(equalTo: self.view.rightAnchor, constant: 0).isActive = true
->    table.bottomAnchor.constraint(equalTo: self.view.bottomAnchor, constant: 0).isActive = true
->    table.backgroundColor = .white
->    table.expandDelegate = self
+>      let table = ExpandTableView.init(generateTestValue(), rowHeight: 40, font: UIFont.systemFont(ofSize: 16), textColor: .gray, hide: false, isArrowFromLeft: false, imagesArray:[UIImage(named: "sU")!, UIImage(named: "sD")!])
  
-3) Relax and Enjoy this Awesome Table View
+3) You can download example app and look how it works.
+
+4) Relax and Enjoy this Awesome Table View
